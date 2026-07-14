@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #B7D1DA;
+    font-size: 1.5rem ;
+    
+}
+
+.container {
+    background-color: #95A3A4;
+    padding : 2rem;
+    border-radius: 1rem;
+    min-height: 45vh;
+    min-width: 40vh;
+}
+
+form select,button,input {
+    outline: none;
+    border:none;
+    width: 100%;
+}
+.amount{
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+input {
+    font-size: 1.2rem;
+    border-radius: 5px ;
+    padding: 5px;
+    border: 1px solid grey;
+}
+
+.dropdown{
+    display: flex;
+    min-height: 25vh;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+.select-container{
+    background-color: #B7D1DA;
+    padding: 10px;
+    border-radius: 5px;
+    display: flex;
+    width: 10rem;
+    height: 4rem;
+    justify-content: space-evenly;
+    justify-items: center;
+    align-items: center;
+    gap: 1rem;
+
+}
+select {
+    width: 200px;
+    font-size: 1rem;
+    border-radius: 5px;
+    padding: 5px;
+    appearance: none;
+    background-image: url('data:image/svg+xml;utf8,<svg fill="black" viewBox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M7 10l5 5 5-5z"/></svg>');
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+}
+
+
+.msg{
+    display: flex;
+    text-align: center;
+    width: 100%;
+    justify-content: center;
+    margin: 0 0 2rem 0;
+    height: 2rem;
+}
+button {
+    /* margin-top: 2rem; */
+    font-size: 1rem;
+    border-radius: 5px;
+    padding: 10px;
+    transition: all 0.1s ease-in-out;
+}
+button:active {
+    box-shadow: 0 1px black;
+    transform: translateY(3px);
+}
+button:hover{
+    cursor: pointer;
+    
+}
+
